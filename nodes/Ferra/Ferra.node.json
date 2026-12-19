@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-base.ferra",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Social Media", "Scheduling"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://tryferra.co/docs/public-api/introduction"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://tryferra.co/docs/public-api/introduction"
+			}
+		]
+	}
+}
