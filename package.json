@@ -10,7 +10,9 @@
   ],
   "license": "MIT",
   "homepage": "https://tryferra.co",
-  "author": "PromptLab",
+  "author": {
+    "name": "PromptLab"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/TryPromptLab/n8n-nodes-ferra.git"
